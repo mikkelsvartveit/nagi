@@ -3,7 +3,7 @@ FROM node:20-alpine AS vite-build
 
 WORKDIR /app
 
-RUN npm install -g pnpm
+RUN npm install -g pnpm@10
 
 COPY package.json pnpm-lock.yaml ./
 
